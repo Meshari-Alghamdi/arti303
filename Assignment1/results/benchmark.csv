@@ -1,0 +1,8 @@
+operation,pandas_ms,polars_ms,speedup,faster
+read file,444.637,37.452,11.87,polars
+filter,15.983,5.194,3.08,polars
+new column,1.207,0.602,2.01,polars
+group by,23.524,8.747,2.69,polars
+sort + top N,64.024,21.732,2.95,polars
+chained pipeline,496.189,30.66,16.18,polars
+join,23.405,3.442,6.8,polars
